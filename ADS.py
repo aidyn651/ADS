@@ -156,7 +156,6 @@ class MyLinkedList:
         return result
 
     # --- Quick Sort / Heap Sort (Упрощенно через массив для краткости примера) ---
-    # Примечание: В реальных условиях Heap Sort на LL крайне неэффективен.
     def heap_sort(self, compare_func):
         # Превращаем в массив, сортируем, возвращаем (имитация Heap logic)
         arr = []
